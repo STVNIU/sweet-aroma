@@ -1,0 +1,154 @@
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  background: var(--cream);
+  padding: 48px 32px 96px;
+}
+
+.hero__grid {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.hero__content {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  border: 1px solid var(--line);
+  background: #f6dfc9bf;
+  padding: 6px 14px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 16.5px;
+  letter-spacing: 0.16em;
+  color: var(--muted);
+}
+
+.hero h1 {
+  max-width: 520px;
+  font-family: var(--font-serif);
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 67.2px;
+  letter-spacing: -0.025em;
+  color: var(--brown);
+}
+
+.hero__desc {
+  max-width: 576px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 29.25px;
+  color: var(--muted);
+}
+
+.hero__cta-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 4px;
+}
+
+.hero__rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 21px;
+  color: var(--muted);
+}
+
+.hero__media {
+  display: flex;
+  flex: 1 0 0;
+  justify-content: flex-end;
+}
+
+.hero__arch {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  max-width: 470px;
+  overflow: hidden;
+  border-radius: 999px 999px 20px 20px;
+  border: 1px solid #e7cbb4b3;
+  background: var(--peach-soft);
+  padding: 24px 16px 0;
+  box-shadow: var(--shadow-sm);
+}
+
+.hero__arch img {
+  width: 100%;
+  aspect-ratio: 460 / 390;
+  object-fit: contain;
+}
+
+.hero__wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 56px;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 32px 16px 80px;
+  }
+
+  .hero__grid {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .hero__content {
+    align-items: center;
+    text-align: center;
+    width: 100%;
+  }
+
+  .hero h1 {
+    max-width: 300px;
+    font-size: 42px;
+    line-height: 44.1px;
+  }
+
+  .hero__desc {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .hero__cta-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero__cta-group .btn {
+    width: 100%;
+  }
+
+  .hero__media {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero__wave {
+    height: 40px;
+  }
+}

@@ -1,0 +1,109 @@
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 22.5px;
+  border: 2px solid transparent;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.btn--primary {
+  background: var(--brown);
+  color: var(--paper);
+  padding: 14px 32px;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn--primary:hover {
+  background: var(--brown-dark);
+}
+
+.btn--outline {
+  background: transparent;
+  border-color: #3b1c12d9;
+  color: var(--brown);
+  padding: 12px 28px;
+}
+
+.btn--outline:hover {
+  border-color: var(--accent);
+}
+
+.tab-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.tab-pill {
+  border-radius: 9999px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--brown);
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.tab-pill:hover {
+  background: var(--peach-soft);
+}
+
+.tab-pill--active,
+.tab-pill--active:hover {
+  border-color: var(--brown);
+  background: var(--brown);
+  color: var(--paper);
+}
+
+.circle-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  border-radius: 9999px;
+  border: 1px solid var(--line);
+  background: var(--cream);
+  color: var(--brown);
+  transition: background-color 160ms ease;
+}
+
+.circle-arrow:hover {
+  background: var(--peach-soft);
+}
+
+.circle-plus {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--peach);
+  color: var(--brown);
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.circle-plus:hover {
+  background: var(--brown);
+  color: var(--paper);
+}

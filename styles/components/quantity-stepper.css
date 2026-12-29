@@ -1,0 +1,99 @@
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 9999px;
+  border: 1px solid var(--line);
+  background: var(--cream);
+}
+
+.stepper button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 9999px;
+  background: transparent;
+  color: var(--brown);
+  font-weight: 700;
+  transition: background-color 150ms ease;
+}
+
+.stepper button:hover:not(:disabled) {
+  background: var(--peach-soft);
+}
+
+.stepper--lg {
+  width: 128px;
+  height: 52px;
+  flex: none;
+  padding: 0 8px;
+}
+
+.stepper--lg button {
+  width: 36px;
+  height: 36px;
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.stepper--lg span {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 22.5px;
+}
+
+.stepper--box {
+  width: 100%;
+  padding: 4px 6px;
+}
+
+.stepper--box button {
+  width: 28px;
+  height: 28px;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.stepper--box .stepper__plus {
+  background: var(--peach);
+}
+
+.stepper--box .stepper__plus:hover:not(:disabled) {
+  background: var(--peach-hover);
+}
+
+.stepper--box button:disabled {
+  opacity: 0.45;
+}
+
+.stepper--box span {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+}
+
+.stepper--cart {
+  background: var(--paper);
+}
+
+.stepper--cart button {
+  width: 28px;
+  height: 28px;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.stepper--cart span {
+  width: 20px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+}
+
+@media (max-width: 768px) {
+  .stepper--lg {
+    width: 100%;
+  }
+}

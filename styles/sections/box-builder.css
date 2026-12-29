@@ -1,0 +1,245 @@
+.box-builder {
+  background: var(--cream);
+  border-top: 1px solid #e7cbb480;
+  padding: 80px 32px;
+}
+
+.box-builder__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.box-builder__layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  width: 100%;
+}
+
+.box-builder__grid {
+  display: grid;
+  flex: 2 0 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.box-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  padding: 12px;
+}
+
+.box-card__thumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 112px;
+  border-radius: 16px;
+  background: #f6dfc9a6;
+  padding: 8px;
+}
+
+.box-card__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.box-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.box-card__name {
+  font-family: var(--font-serif);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 17.5px;
+  color: var(--brown);
+}
+
+.box-card__sku {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16.5px;
+  color: var(--muted);
+}
+
+.box-summary {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.box-summary__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.box-summary__head h3 {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 30px;
+  color: var(--brown);
+}
+
+.box-summary__badge {
+  border-radius: 9999px;
+  background: var(--red);
+  padding: 4px 10px;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 15px;
+  color: #ffffff;
+}
+
+.box-progress {
+  width: 100%;
+  height: 10px;
+  overflow: hidden;
+  border-radius: 9999px;
+  border: 1px solid var(--line);
+  background: var(--cream);
+  margin-bottom: 16px;
+}
+
+.box-progress__fill {
+  height: 100%;
+  background: var(--accent);
+  transition: width 200ms ease;
+}
+
+.box-summary__items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.box-summary__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--cream);
+  padding: 8px 12px;
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--brown);
+}
+
+.box-summary__item span {
+  font-weight: 600;
+}
+
+.box-summary__item strong {
+  font-weight: 700;
+}
+
+.box-summary__empty {
+  font-size: 12px;
+  color: var(--muted);
+  padding: 6px 0;
+}
+
+.box-summary__totals {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+
+.box-summary__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--muted);
+}
+
+.box-summary__row--save {
+  color: var(--green);
+  font-weight: 600;
+}
+
+.box-summary__row--total {
+  padding-top: 4px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  color: var(--brown);
+}
+
+.box-summary__cta {
+  width: 100%;
+  height: 48px;
+  margin-top: 16px;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--brown);
+  color: var(--paper);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  transition: background-color 150ms ease;
+}
+
+.box-summary__cta:hover:not(:disabled) {
+  background: var(--brown-dark);
+}
+
+.box-summary__cta:disabled {
+  background: var(--line);
+  color: var(--muted);
+}
+
+@media (max-width: 960px) {
+  .box-builder__layout {
+    flex-direction: column;
+  }
+
+  .box-builder__grid,
+  .box-summary {
+    width: 100%;
+    flex: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .box-builder {
+    padding: 56px 16px;
+  }
+
+  .box-builder .tab-pill {
+    padding: 8px 16px;
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .box-builder__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .box-summary {
+    padding: 20px;
+  }
+}

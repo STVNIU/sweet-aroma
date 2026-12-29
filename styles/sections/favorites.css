@@ -1,0 +1,42 @@
+.favorites {
+  background: var(--paper);
+  padding: 80px 32px;
+}
+
+.favorites__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.favorites__arrows {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.favorites__track {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 16px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+@media (max-width: 768px) {
+  .favorites {
+    padding: 56px 16px;
+  }
+
+  .favorites__arrows {
+    display: none;
+  }
+
+  .favorites__track {
+    gap: 16px;
+  }
+}

@@ -1,0 +1,144 @@
+.site-header {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 16px 24px 8px;
+  background: var(--cream);
+}
+
+.header__bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  max-width: 1080px;
+  height: 68px;
+  padding: 0 40px;
+  border-radius: 6px;
+  border: 1px solid #e7cbb4b3;
+  background: var(--paper);
+  box-shadow: var(--shadow-header);
+}
+
+.header__logo {
+  white-space: nowrap;
+  font-family: var(--font-serif);
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 34.5px;
+  letter-spacing: 0.12em;
+  color: var(--brown);
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.header__nav a {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  letter-spacing: 0.09em;
+  color: var(--brown);
+  transition: color 150ms ease;
+}
+
+.header__nav a:hover {
+  color: var(--accent);
+}
+
+.header__nav-dropdown {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.header__cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  padding: 8px;
+  color: var(--brown);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 19.5px;
+  transition: background-color 150ms ease;
+}
+
+.header__cart:hover {
+  background: var(--cream);
+}
+
+.header__toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--brown);
+}
+
+.header__toggle:hover {
+  background: var(--cream);
+}
+
+@media (max-width: 768px) {
+  .site-header {
+    padding: 16px 12px 8px;
+  }
+
+  .header__bar {
+    height: 62px;
+    padding: 0 16px;
+  }
+
+  .header__logo {
+    font-size: 18px;
+    line-height: 27px;
+  }
+
+  .header__actions {
+    gap: 12px;
+  }
+
+  .header__toggle {
+    display: inline-flex;
+  }
+
+  .header__nav {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    z-index: 40;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px 20px;
+    border-radius: 12px;
+    border: 1px solid #e7cbb4b3;
+    background: var(--paper);
+    box-shadow: var(--shadow-header);
+  }
+
+  .header__nav--open {
+    display: flex;
+  }
+}
